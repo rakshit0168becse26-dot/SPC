@@ -1,3 +1,4 @@
+//Pythagorean Triplet Counter//
 #include <stdio.h>
 int main()
 {
