@@ -1,4 +1,4 @@
-//Palindrome Number using  while loop//
+//Palindrome Number using while loop//
 #include <stdio.h>
 int main()
 {
@@ -25,3 +25,7 @@ int main()
     }
     else
     {
+        printf("Not Palindrome\n");
+    }
+    return 0;
+}
