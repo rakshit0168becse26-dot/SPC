@@ -1,4 +1,4 @@
-//Sum of Even and Odd Numbers//
+//Sum of Even and Odd Numbers from 1 to n//
 #include <stdio.h>
 int main() {
     long long n, even_sum = 0, odd_sum = 0;
